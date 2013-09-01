@@ -62,7 +62,7 @@ a Request Object contains:
 
  e.g. `"url": "/request_token"`
 
-* __format__: the format of parameters. It can be `url` (default value)  or `json`
+* __format__: the format of the provider's response in the callback. It can be `url` (default value)  or `json`
 
  e.g. `"format": "json"`
 
