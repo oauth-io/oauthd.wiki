@@ -90,8 +90,6 @@ Keywords are used to allow you to perform all your request:
 
 * __{{state}}__ => replaced by the state of your app. If not present in the query, it will be included in 
 
-* __{{callback}}__ => configured in oauth.io when adding a new provider in your apikey manager
-
 Example of a valid Request Object used for the Authorize step of Facebook:
 
 <pre>"authorize": {
