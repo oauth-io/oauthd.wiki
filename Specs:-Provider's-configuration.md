@@ -109,13 +109,13 @@ This object contains every configurable parameter from the Key manager and can b
 
 e.g. <pre>"parameters": {
   	"client_id": "string"
-	“scope”: {
-		“values”: {
-			“choice1”: “choice1 allow your user to do x”,
-			“choice2”: “choice2 allow your user to do y”
+	"scope": {
+		"values": {
+			"choice1": "choice1 allow your user to do x",
+			"choice2": "choice2 allow your user to do y"
 		},
-		cardinality: “*”,
-		separator: “,”
+		"cardinality": "*",
+		"separator": ","
 	}
 }</pre>
 
