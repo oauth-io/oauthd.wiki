@@ -1,6 +1,6 @@
 To add a provider on oauthd, you just have to add two files:
-- provider.png: 32x32px PNG logo
-- provider.json: JSON file that contains all information about the endpoints.
+- `provider.png`: 32x32px PNG logo
+- `provider.json`: JSON file that contains all information about the endpoints.
 
 <pre>{
     "name": <a href="#name">{Name}</a>
