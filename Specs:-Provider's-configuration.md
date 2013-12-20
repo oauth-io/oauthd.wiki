@@ -59,7 +59,7 @@ If the request object contains only an __url__ field, you can compact it to the 
 
 a Request Object contains:
 
-* __url__: relative or absolute url of the endpoint. For the __request__ field, this must be an absolute url and only the scheme and domain are used.
+* __url__: relative or absolute url of the endpoint. For the __request__ field and if present, this must be an absolute url and only the scheme and domain are used (else this will use the __url__ from the root scope).
 
  e.g. `"url": "/request_token"`
 
@@ -67,7 +67,7 @@ a Request Object contains:
 
  e.g. `"format": "json"`
 
-* __method__: the method determines if the request_token / access_token / refresh or revoke request have to be done using `get` (default value) or `post`. In the `revoke` field, this also can be `delete`
+* __method__: the method determines if the request_token / access_token / refresh or revoke request have to be done using `post` (default value) or `get`. In the `revoke` field, this can also be `delete`
 
  e.g. `"method": "post"`
 
@@ -95,9 +95,13 @@ Keywords are used to allow you to perform all your request:
 
 * __{{callback}}__ => replaced by the callback URL 
 
-* __{{token}}__ => replaced by the access token
-
 * __{{state}}__ => replaced by the state of your app. If not present in the query, it will be included in __{{callback}}__
+
+* __{{code}}__ => for oauth2.authorize, the received code
+
+* __{{token}}__ => in oauth2.request and oauth2.refresh, replaced by the access token
+
+* __{{refresh_token}}__ => in oauth2.refresh, replaced by the refresh token
 
 Example of a valid Request Object used for the Authorize step:
 
