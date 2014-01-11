@@ -103,6 +103,8 @@ Keywords are used to allow you to perform all your request:
 
 * __{{refresh_token}}__ => in oauth2.refresh, replaced by the refresh token
 
+* __{{nonce}}__ => replaced by a random string
+
 Example of a valid Request Object used for the Authorize step:
 
 <pre>"authorize": {
