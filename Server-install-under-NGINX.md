@@ -31,6 +31,6 @@
         ssl_certificate_key  /etc/ssl/mycert.key;
 
         location /oauth {
-          proxy_pass  http://localhost:6284;  // nothing else is required :)
+          proxy_pass  http://127.0.0.1:6284;  // nothing else is required :)
         }
     }
