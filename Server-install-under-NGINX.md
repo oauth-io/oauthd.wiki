@@ -1,4 +1,3 @@
-
 ## Requirements
 * Publicly available SSL HTTP server (e.g. through NGINX), with domain `ssl.example.com`
 * Use HTTP server to Proxy from `/oauth` HTTP context root to allow use of other web apps under SSL
@@ -7,7 +6,7 @@
 
 ## Configuration files
 
-### `config.local.js``
+### `config.local.js`
 
 **Note**: I do not use `ssl` settings, i use the WebServer's
 
