@@ -13,7 +13,7 @@ To test the validity of your description, you can run `npm test` to see errors a
     "href": <a href="#name">{Href Object}</a>
 }</pre>
 
-All fields are described below. You should keep them as compact as possible, they will be expanded using the <a href="expended_providers">default values and sugar</a>
+All fields are described below. You should keep them as compact as possible, they will be expanded using the <a href="Expanded-providers">default values and sugar</a>
 
 <a id="name"></a>Name
 ----
