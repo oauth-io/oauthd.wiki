@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Quickstart]]
-* [[Documentation]]
+* Documentation
   * [[API]]
   * [[Command Line Interface]]
   * [[Configuration]]
