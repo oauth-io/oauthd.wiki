@@ -45,11 +45,7 @@ Default plugins are furnished to ensure a working minimum environment, with:
 You can learn more about plugins development
 [here](https://github.com/oauth-io/oauthd/wiki/Plugins-development).
 
-## How does it work?
-
-Bootstrap your **oauthd**: check out our [quickstart tutorial](https://github.com/oauth-io/oauthd/wiki/Quickstart).
-
-### Installation
+## Installation
 
 Currently, **oauthd** relies on [node.js](http://nodejs.org/), [npm](https://www.npmjs.org/), [redis](http://redis.io/) and the npm package [grunt-cli](https://www.npmjs.org/package/grunt-cli) to work.
 
@@ -67,7 +63,7 @@ Learn more about the **oauthd**
 [configuration](https://github.com/oauth-io/oauthd/wiki/Configuration) and the 
 [command line features](https://github.com/oauth-io/oauthd/wiki/Command-Line-Interface).
 
-### Usage
+## Usage
 
 You can use the **oauthd** server from you app directly through the API or use one
 of our SDKs:
@@ -86,6 +82,10 @@ of our SDKs:
 Learn more about the **oauthd** 
 [apis](https://github.com/oauth-io/oauthd/wiki/API) and the 
 [oauthd-sdks](https://github.com/oauth-io/oauthd/wiki/Server-and-client-side-SDKs).
+
+## Awesome, let's get started
+
+Bootstrap your **oauthd**: check out our [quickstart tutorial](https://github.com/oauth-io/oauthd/wiki/Quickstart).
 
 ## Contact
 
