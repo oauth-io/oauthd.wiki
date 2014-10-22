@@ -1,7 +1,3 @@
-oauthd Command Line Interface
-=============================
-
-
 Once you've installed the **oauthd** npm package globally, you will have the `oauthd`
 command available.
 
