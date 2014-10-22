@@ -1,7 +1,3 @@
-oauthd Configuration
-====================
-
-
 To configure an oauthd instance, you can override properties in the `config.js` file.
 
 The following properties are available:
