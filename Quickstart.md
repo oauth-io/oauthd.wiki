@@ -1,6 +1,3 @@
-Quickstart
-============
-
 ## Step 0: Pre-requisite
 
 **oauthd** is a solution based on node.js that enables you to set 
