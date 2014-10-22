@@ -87,7 +87,7 @@ Learn more about the **oauthd**
 [apis](https://github.com/oauth-io/oauthd/wiki/API) and the 
 [oauthd-sdks](https://github.com/oauth-io/oauthd/wiki/Server-and-client-side-SDKs).
 
-## Awesome, let's get started
+## Let's get started
 
 Bootstrap your **oauthd**: check out our [quickstart tutorial](https://github.com/oauth-io/oauthd/wiki/Quickstart).
 
