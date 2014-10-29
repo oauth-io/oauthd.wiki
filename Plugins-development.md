@@ -1,3 +1,6 @@
+Plugins development
+===================
+
 >Please take into account that this article is a draft and is not yet finished
 
 oauthd is built to be extendable, thanks to plugins, which can add a lot of different features, like statistics, user management, or other API unifications.
@@ -87,5 +90,27 @@ The function's return value must be an object containing the plugin's interface.
 
 You should use these special methods to ensure that what you do is done at the right time. For example, if you're trying to add an endpoint before the server is created, or if you're calling other plugins before they are loaded, you'll most probably have problems.
 
+Among these special methods, you have:
+
+- `init`: This method is called for each installed plugin right before the `server.listen` is called, but after the default middlewares. These middlewares include parsing the body of the request, if the request's `Content-Type` is  or in application/x-www-form-urlencoded.
+- `raw`: This method is called for each installed plugin right before the default middlewares are added.
+
+Other methods or objects returned in this object will be available to other plugins in `env.plugins["yourpluginname"]`, or `env.plugins["yourplugintype"]` if you specified a type in the `plugin.json` file.
+
 ####Creating an endpoint
 
+Usually, you'll create your server endpoints in the `init` method returned by your plugin.
+
+For example, let's say we want our plugin to catch  GET requests to `/helloworld` and respond with `HELLO WORLD`:
+
+```
+module.exports = function(env) {
+    return {
+        init: function () {
+            env.server.get('/helloworld', function (req, res) {
+                res.send 200, 'HELLO WORLD'
+            });
+        }
+    };
+}
+```
