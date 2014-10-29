@@ -1,3 +1,5 @@
+>Please take into account that this article is a draft and is not yet finished
+
 oauthd's API is composed of two main parts, the base features API, and the auth API.
 These are extended by endpoints brought by plugins and extensions. Each plugin
 brings its own set of endpoints.
