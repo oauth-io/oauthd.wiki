@@ -1,3 +1,5 @@
+>Please take into account that this article is a draft and is not yet finished
+
 ## Step 0: Pre-requisite
 
 **oauthd** is a solution based on node.js that enables you to set 
