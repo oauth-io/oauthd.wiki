@@ -221,3 +221,4 @@ These interfaces are listed on the left menu of the oauthd default front dashboa
 
 ![Plugin interfaces](http://oauth-io.github.io/oauthd/screenshots/plugin-interfaces.png)
 
+Plugin configuration will usually be available in that kind of interfaces.
