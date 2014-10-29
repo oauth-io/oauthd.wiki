@@ -30,6 +30,6 @@ that you need to set the oauthd URL.
 Using oauthd with the API
 -------------------------
 
-Please refer to the [API section](https://github.com/...) of this wiki.
+Please refer to the [API section](https://github.com/oauth-io/oauthd/wiki/API) of this wiki.
 
 
