@@ -7,6 +7,7 @@
   * [[Command Line Interface]]
   * [[Configuration]]
   * [[Server and client side SDKs]]
+  * [[Plugin installation and usage]]
 * Resources
   * [[Understanding client side flow and server side flow]]
   * [[Server install under NGINX]]
