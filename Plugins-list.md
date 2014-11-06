@@ -1,3 +1,16 @@
+To install a plugin from its git repository, just run the command like this:
+
+```sh
+$ oauthd plugins install https://plugin/git/repo#tag-or-branch
+```
+
+To install all the plugins listed in the `plugins.json` file, just run the following
+command:
+
+```sh
+$ oauthd plugins install
+```
+
 ### Default plugins:
 Default plugins are furnished to ensure a working minimum environment.
 ##### Request system plugin:
