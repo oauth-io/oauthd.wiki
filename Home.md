@@ -47,7 +47,7 @@ Default plugins are furnished to ensure a working minimum environment, with:
 You can learn more about plugins development
 [here](https://github.com/oauth-io/oauthd/wiki/Plugins-development).
 
-[Plugins list here.](https://github.com/oauth-io/oauthd/wiki/Plugins-list)
+Plugins list [here].(https://github.com/oauth-io/oauthd/wiki/Plugins-list)
 
 ## Installation
 
