@@ -1,3 +1,5 @@
+### Usage
+
 To install a plugin from its git repository, just run the command like this:
 
 ```sh
