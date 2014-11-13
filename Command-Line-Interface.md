@@ -83,7 +83,7 @@ Server is ready (load time: 1.12s) Mon, 13 Oct 2014 13:08:14 GMT
 ```
 
 Please note that you can modify the server's configuration by overriding the properties of the 
-`config.js` in a `config.local.js` file. Please see the [Configuration](https://github.com) section of this
+`config.js` in a `config.local.js` file. Please see the [Configuration](https://github.com/oauth-io/oauthd/wiki/Configuration) section of this
 wiki to get more information.
 
 Once the instance server is started, you can access the web interface to create your first app and configure its API providers. To learn more about this, please follow [this link](https://github.com/...).
