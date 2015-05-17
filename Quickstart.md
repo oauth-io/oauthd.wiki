@@ -3,7 +3,7 @@
 ## Step 0: Pre-requisite
 
 **oauthd** is a solution based on node.js that enables you to set 
-up and run your own stand-alone, completly free, web Background API Server.  
+up and run your own stand-alone, completely free, web Background API Server.  
 
 Pre-requisite to the oauthd installation are:
 - [Node.js](http://nodejs.org/)
