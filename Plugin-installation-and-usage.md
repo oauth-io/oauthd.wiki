@@ -33,7 +33,7 @@ This file looks like this (with default plugins installed):
 {
     "request": {
         "repository": "https://github.com/oauth-io/oauthd-request",
-        "version": "0.x.x",
+        "version": "0.x.x"
     },
     "slashme": {
         "repository": "https://github.com/oauth-io/oauthd-slashme",
