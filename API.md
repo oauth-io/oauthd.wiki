@@ -514,7 +514,30 @@ e.g.
 
 `https://mydomain.com/oauth/callback#oauthio=%7B%22access_token%22%3D%22xxxxxx%22...`
 
-You must redirect the user or remove the url fragment as soon as you receive the results.
+If you set the `redirect_type` parameter to `server`, the result in sent in the url query instead of fragment. With this option, you should check that your oauthd app is set to "server-side authentication" ("prevent front-end auth" on oauth.io) so you can receive a code instead of the access token directly. This way, only your server can get the access token:
+
+```
+{
+  "status":"success",
+  "data": {
+    "code":"Bqr_QxSl3l_mnuBQDEMizl_bkt8"
+  },
+  "state":"...",
+  "provider":"facebook"
+}
+```
+
+You must redirect the user or remove the url fragment or query as soon as you receive the results.
+
+To exchange a code for an access token, you must call
+
+POST `/auth/access_token`
+
+|    **Field**      | **Description**                                |
+| ----------------- | ---------------------------------------------- |
+|    **code**       | `Required` The code to exchange for an access token     |
+|    **key**        | `Required` The oauthd app's public key       |
+|    **secret**     | `Required` The oauthd app's secret key       |
 
 ### Receive the result from a popup
 
@@ -543,7 +566,7 @@ document.body.appendChild(frm);
 
 If you are using a chrome extension, `chrome.runtime.onMessageExternal.addListener` will be used and you must use `chrome.runtime.onMessageExternal.addListener` to receive the message.
 
-In any case, you MUST check the event origin to be your oauthd domain. e.g. `https://mysite.io`
+In any case, you MUST check the event origin to be your oauthd domain. e.g. `https://mydomain.com`
 
 
 ### Working with the results
