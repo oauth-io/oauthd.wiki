@@ -177,7 +177,7 @@ the href object contains a list of url for help the developers to discover fastl
 
 * `apps` is the url to create and manage the user’s apps.
 
-* `provider` is the url of your site, with the sign up and login bouton.
+* `provider` is the url of your site, with the sign up and login button.
 
 e.g. for Github:
 
