@@ -1,3 +1,9 @@
+---
+>
+> This does not work anymore (#195). Until it is fixed, you have to mount oauthd on a root path.
+>
+---
+
 ## Requirements
 * Publicly available SSL HTTP server (e.g. through NGINX), with domain `ssl.example.com`
 * Use HTTP server to Proxy from `/oauth` HTTP context root to allow use of other web apps under SSL
