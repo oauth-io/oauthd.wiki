@@ -17,7 +17,7 @@ We added an implicit state to check the flow integrity:
 
 ![Client Side Flow](http://oauth-io.github.io/oauthd/images/oauthio/client-side-flow.png)
 
-#The server-side flow
+# The server-side flow
 
 *Definition:* By server-side flow we mean that the back-end makes the API call to our API endpoint.
 
@@ -35,7 +35,7 @@ All of this is done automatically by our server-side SDKs ([NodeJs](https://oaut
 
 ![Server Side Flow](http://oauth-io.github.io/oauthd/images/oauthio/server-side-flow.png)
 
-#Security concerns
+# Security concerns
 
 - The received codes are single use codes, and have a short expiration time, to prevent a third person from using them
 - The valid domains/url depend on the details level. The user can restrict this to a single URL `scheme://domain:port/path`: the more detailed the URL is, the smaller the attack surface
