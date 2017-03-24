@@ -1,6 +1,6 @@
 This section details security matters in **oauthd** and explains how the client-side flow and server-side flow work when using this solution.
 
-#The client-side flow
+# The client-side flow
 
 *Definition:* By client-side flow we mean that the calls to the **oauthd** API are made directly from the front-end by using one of our front-end SDKs, and not from the back-end.
 
