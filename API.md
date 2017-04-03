@@ -496,7 +496,7 @@ if (window.addEventListener) {
 
 To allow IE to use a cross-domain cross-window messaging, you must additionally include an hidden iframe to `/auth/iframe`
 
-````
+```js
 var frm = document.createElement("iframe");
 frm.src = "https://oauth.io/auth/iframe?d=mydomain.com";
 frm.width = 0;
