@@ -47,4 +47,4 @@ And more generally:
 
 - We have avoided URL fragment leak (to get an access_token from a referrer)
 - We have checked lots of CSRF/XSS potential security exploits
-- **The website is API based/driven, so security is easier to manage**
+- The website is API based/driven, so security is easier to manage
