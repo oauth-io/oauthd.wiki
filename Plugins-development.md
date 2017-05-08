@@ -9,9 +9,9 @@ oauthd acts as an OAuth backend to your front-end application, and provides you 
 
 <!-- In this page, we'll explain how to develop your own plugin through a simple plugin unifying Facebook's, Twitter's and Google+'s share feature. -->
 
-##How to develop a plugin
+## How to develop a plugin
 
-###Needed setup
+### Needed setup
 
 To follow this tutorial, you'll need a working oauthd instance, and oauthd installed with all required dependencies.
 
@@ -23,7 +23,7 @@ $ oauthd init
 
 This will ask you for an instance name, and create an instance folder, containing four default plugins (front, admin-auth, request and slashme).
 
-###Creating the plugin
+### Creating the plugin
 
 In your instance, run the following command:
 
@@ -46,7 +46,7 @@ plugins/myplugin
 
 That's the folder in which you are going to develop your plugin. This folder is also a git repository by default, in which you should add a remote to publish the plugin.
 
-###Editing the plugin.json
+### Editing the plugin.json
 
 The `plugin.json` file describes your plugin. Here are the list of available fields:
 
@@ -57,7 +57,7 @@ The `plugin.json` file describes your plugin. Here are the list of available fie
 
 You can add any other field, which will be available to other plugins.
 
-###Getting to the code
+### Getting to the code
 
 The entry point of the plugin is the `index.js` file, which is loaded at startup by oauthd.
 
@@ -71,7 +71,7 @@ module.exports = function(env) {
 
 All your plugin's code should be written in the function returned to `module.exports`.
 
-####`env` argument
+#### `env` argument
 
 This function takes an object `env` as argument, which provides you with a complete interface with oauthd's core features and to other plugins features. The `env` variable represents the oauthd environment for your plugin.
 
@@ -83,7 +83,7 @@ These are the most commonly used elements of the `env` object.
 - `env.plugins`: An array containing all the plugins's interface.
 
 
-####Return object
+#### Return object
 
 
 The function's return value must be an object containing the plugin's interface. It may also contain special methods that are called at specific times (for example, methods that will allow you to add endpoints to the server, etc.).
@@ -97,7 +97,7 @@ Among these special methods, you have:
 
 Other methods or objects returned in this object will be available to other plugins in `env.plugins["yourpluginname"]`, or `env.plugins["yourplugintype"]` if you specified a type in the `plugin.json` file.
 
-####Creating an endpoint
+#### Creating an endpoint
 
 Usually, you'll create your server endpoints in the `init` method returned by your plugin.
 
