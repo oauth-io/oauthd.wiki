@@ -105,6 +105,10 @@ Keywords are used to allow you to perform all your request:
 
 * __{{nonce}}__ => replaced by a random string
 
+* __{{code_verifier}}__ => replaced by a random 50 symbols length string for PKCE challenge.
+
+* __{{code_challenge}}__ => replaced by a base64 URL-encode sha256 hash from {{code_verifier}}. 
+
 Example of a valid Request Object used for the Authorize step:
 
 <pre>"authorize": {
