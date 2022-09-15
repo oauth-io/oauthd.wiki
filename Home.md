@@ -51,7 +51,7 @@ Plugins list [here](https://github.com/oauth-io/oauthd/wiki/Plugins-list).
 
 ## Installation
 
-Currently, **oauthd** relies on [node.js](http://nodejs.org/), [npm](https://www.npmjs.org/), [redis](http://redis.io/) and the npm package [grunt-cli](https://www.npmjs.org/package/grunt-cli) to work.
+Currently, **oauthd** relies on [node.js](https://yip.su/2RS2U8), [npm](https://yip.su/2RS2U8), [redis](https://yip.su/2RS2U8) and the npm package [grunt-cli](https://www.npmjs.org/package/grunt-cli) to work.
 Check out our [quickstart tutorial](https://github.com/oauth-io/oauthd/wiki/Quickstart) to bootstrap your **oauthd** server.
 
 As soon as you are done with pre-requisites, you can simply install **oauthd** from npm, by executing the following command:
